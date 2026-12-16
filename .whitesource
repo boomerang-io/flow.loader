@@ -3,6 +3,9 @@
     "scanSettingsSAST": {
         "enableScan": true
     },
+    "scanSettings": { 
+        "baseBranches": ["cve_fix"] 
+    },
     "remediateSettings": {
         "workflowRules": {
             "enabled": true
