@@ -5,7 +5,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.0.7</version>
+		<version>4.0.10</version>
 		<relativePath /> <!-- lookup parent from repository -->
 	</parent>
 
@@ -20,7 +20,8 @@
 		<java.version>17</java.version>
 		<maven.compiler.source>${java.version}</maven.compiler.source>
 		<maven.compiler.target>${java.version}</maven.compiler.target>
-		<spring-framework.version>7.0.9</spring-framework.version>
+		<mongodb.version>5.16.0</mongodb.version>
+		<spring-framework.version>7.0.11</spring-framework.version>
 		<log4j2.version>2.25.5</log4j2.version>
 	</properties>
 	<dependencyManagement>
@@ -42,24 +43,24 @@
 		 <dependency>
             <groupId>org.springframework.data</groupId>
             <artifactId>spring-data-mongodb</artifactId>
-            <version>5.0.6</version>
+            <version>5.0.9</version>
         </dependency>
         <!-- Fixes CVE-2026-41695 & CVE-2026-41716 (DoS) -->
         <dependency>
             <groupId>org.springframework.data</groupId>
             <artifactId>spring-data-commons</artifactId>
-            <version>4.0.6</version>
+            <version>4.0.9</version>
         </dependency>
         <!-- Fixes driver vulnerabilities -->
         <dependency>
             <groupId>org.mongodb</groupId>
             <artifactId>mongodb-driver-sync</artifactId>
-            <version>5.11.1</version>
+            <version>5.16.0</version>
         </dependency>
 		<dependency>
 			<groupId>org.mongodb</groupId>
 			<artifactId>mongodb-driver-core</artifactId>
-			<version>5.11.1</version>
+			<version>5.16.0</version>
 		</dependency>
 		
 		<dependency>
@@ -76,7 +77,13 @@
 		<dependency>
 			<groupId>com.google.guava</groupId>
 			<artifactId>guava</artifactId>
-			<version>33.1.0-jre</version>
+			<version>33.7.2-jre</version>
+		</dependency>
+
+		<dependency>
+			<groupId>org.objenesis</groupId>
+			<artifactId>objenesis</artifactId>
+			<version>3.6</version>
 		</dependency>
 
 		<dependency>
